@@ -1,6 +1,6 @@
 <!-- Banner animé -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=200&section=header&text=ALYM%27HADJI%20Na%C3%AFmoudine&fontSize=36&fontColor=00b4d8&fontAlignY=45&desc=D%C3%A9veloppeur%20Web%20Full-Stack%20%C2%B7%20BTS%20SIO%20SLAM&descColor=90e0ef&descSize=16&descAlignY=65&animation=fadeIn" alt="header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=200&section=header&text=ALYM%27HADJI%20Na%C3%AFmoudine&fontSize=36&fontColor=00b4d8&fontAlignY=45&desc=D%C3%A9veloppeur%20Web%20Full-Stack%20%C2%B7%20Licence%20Pro&descColor=90e0ef&descSize=16&descAlignY=65&animation=fadeIn" alt="header"/>
 </div>
 
 <h1 align="center">
