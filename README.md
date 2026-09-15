@@ -15,7 +15,7 @@
 name       : "Naïmoudine ALYM'HADJI"
 alias      : DaemonZanark
 location   : "Angers 🇫🇷"
-formation  : "BTS SIO option SLAM — alternance"
+formation  : "Licence Pro — applications web et mobile"
 focus      : "Laravel · DevOps · Full-Stack"
 ```
 
